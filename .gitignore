@@ -4,3 +4,5 @@ coverage
 /example*
 *~
 Gemfile.lock
+config.bat
+node_modules
